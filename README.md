@@ -7,6 +7,9 @@ A multi-page tourist guide website for Lahore, Pakistan. Built with vanilla HTML
 | Page | File | Description |
 |------|------|-------------|
 | Home | `index.html` | Landing page with background video, intro text, and blog carousel |
+| Explore | `explore.html` | Overview of things to do |
+| Attractions | `attractions.html` | Sights and places to visit |
+| Cafés | `cafe.html` | Café recommendations |
 | Restaurants | `resturant.html` | Restaurant recommendations in Lahore |
 | Food & Drinks | `food.html` | Overview of food and drink options |
 | Shopping | `shopping.html` | Shopping guide |
